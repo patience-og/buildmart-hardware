@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | BuildMart Hardware</title>
+
+<meta name="description" content="Review your selected hardware products and prepare your order with BuildMart Hardware in Meru, Kenya.">
+
+<meta name="robots" content="noindex, follow">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>BUILDMART</h2>
+            <p>Everything You Need to Build Better.</p>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+
+        <h1>My Shopping Cart</h1>
+
+        <div id="cart-items">
+            <!-- Products will appear here -->
+        </div>
+
+       <div class="cart-summary">
+
+    <h2>Order Summary</h2>
+
+    <p>
+        Total: KES <span id="cart-total">0</span>
+    </p>
+
+</div>
+
+
+<!-- CHECKOUT DETAILS -->
+
+<section class="checkout-section">
+
+    <h2>Delivery Information</h2>
+
+    <form id="checkout-form">
+
+        <div class="form-group">
+            <label for="checkout-name">Full Name</label>
+            <input
+                type="text"
+                id="checkout-name"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="checkout-phone">Phone Number</label>
+           <input
+    type="tel"
+    id="checkout-phone"
+    placeholder="e.g. 0712345678"
+    pattern="^(?:\+254|254|0)7\d{8}$"
+    title="Enter a valid Kenyan mobile number."
+    required
+>
+        </div>
+
+        <div class="form-group">
+            <label for="checkout-location">Delivery Location</label>
+            <input
+                type="text"
+                id="checkout-location"
+                placeholder="Enter your town or area"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="checkout-address">Delivery Address</label>
+            <textarea
+                id="checkout-address"
+                placeholder="Enter your estate, street or building"
+                rows="3"
+                required
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="delivery-method">Order Method</label>
+
+            <select id="delivery-method" required>
+                <option value="">Select an option</option>
+                <option value="Delivery">Home/Business Delivery</option>
+                <option value="Pickup">Store Pickup</option>
+            </select>
+        </div>
+
+        <button type="submit" id="checkout-button">
+            Continue to WhatsApp
+        </button>
+
+    </form>
+
+</section>
+
+    </main>
+
+    <footer>
+        <h2>BUILDMART HARDWARE</h2>
+        <p>Everything You Need to Build Better.</p>
+        <p>&copy; 2026 BuildMart Hardware. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
